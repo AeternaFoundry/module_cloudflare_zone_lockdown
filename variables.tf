@@ -16,7 +16,7 @@ EOT
       target = optional(string)
       value  = optional(string)
     }))
-    urls        = list(string)
+    urls        = set(string)
     zone_id     = string
     description = optional(string)
     paused      = optional(bool)
